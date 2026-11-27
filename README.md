@@ -2,228 +2,178 @@
   <img src="cover.png" width="100%">
 </p>
 
-# 🛒 Ecommerce Sales Analysis using Python, MySQL & Power BI
+# 🛒 Ecommerce Sales Analysis — Python, MySQL & Power BI
 
-A complete end-to-end ecommerce analytics project including data cleaning, SQL analysis, dashboard creation, and business insights.
+> An end-to-end data analytics project analyzing 5,000 ecommerce transactions to uncover sales trends, customer behavior, regional performance, and actionable business insights.
 
+---
 
 ## 📌 Project Summary
 
 | Feature | Details |
-|---------|---------|
-| 🗂 Dataset | 5,000 Ecommerce Transactions |
-| 🛠 Tools | Python, MySQL, Power BI |
+|---|---|
+| 📦 Dataset | 5,000 Ecommerce Transactions (2024–2025) |
+| 🛠️ Tools | Python, MySQL, Power BI |
 | 📊 Dashboard | Interactive Power BI Dashboard |
-| 🧹 Data Cleaning | Completed |
+| 🧹 Data Cleaning | ✅ Completed |
 | 📈 EDA | Exploratory Data Analysis |
-| 💾 SQL Queries | 10+ Business Queries |
+| 🗄️ SQL Queries | 10+ Business Queries |
 
-
-## 📌 Project Overview
-
-This project analyzes ecommerce sales data using Python, MySQL, and Power BI to uncover business insights and improve decision-making.
-
-The project includes:
-
-- 🧹 Data Cleaning
-- 📊 Exploratory Data Analysis (EDA)
-- 🗄️ SQL Analysis
-- 📈 Dashboard Creation
-- 💡 Business Insights
-- 📑 Reporting
+---
 
 ## 🎯 Problem Statement
 
-Businesses generate thousands of ecommerce transactions every day, making it difficult to identify sales trends, profitable categories, customer purchasing behavior, and regional performance.
+Businesses generate thousands of ecommerce transactions daily, making it difficult to identify:
+- Sales trends over time
+- Profitable product categories
+- Customer purchasing behavior
+- Regional performance differences
 
-The objective of this project is to analyze ecommerce sales data using Python, MySQL, and Power BI to transform raw transaction data into meaningful business insights and interactive dashboards.
+This project transforms raw transaction data into **meaningful business insights** using Python, MySQL, and Power BI.
 
+---
 
 ## 📊 Dataset Information
 
-- 📦 Total Orders: 5,000
-- 🌍 Regions: North, South, East, West
-- 🛍️ Categories: Multiple Product Categories
-- 💳 Payment Modes:
-  - COD
-  - Credit Card
-  - Debit Card
-  - Net Banking
-  - UPI
+| Attribute | Details |
+|---|---|
+| 📦 Total Orders | 5,000 |
+| 🌍 Regions | North, South, East, West |
+| 🛍️ Categories | Multiple Product Categories |
+| 💳 Payment Modes | COD, Credit Card, Debit Card, Net Banking, UPI |
+| 📅 Period | 2024 – 2025 |
 
-The dataset contains ecommerce transactions from 2023–2025 and is used for business analytics and dashboard development.
+---
 
+## 🛠️ Tech Stack
 
-## 🛠️ Technologies Used
+| Layer | Tools |
+|---|---|
+| **Language** | Python, SQL |
+| **Database** | MySQL |
+| **Python Libraries** | Pandas, NumPy, Matplotlib, Seaborn |
+| **Visualization** | Power BI |
+| **Environment** | Jupyter Notebook |
+| **Version Control** | Git & GitHub |
 
-### Programming
-
-- Python
-- MySQL
-
-### Python Libraries
-
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-
-### Visualization
-
-- Power BI
-
-### Tools
-
-- Jupyter Notebook
-- Git
-- GitHub
-
-
-## ⭐ Project Features
-
-- 📊 Exploratory Data Analysis (EDA)
-- 🧹 Data Cleaning & Preprocessing
-- 🗄️ SQL Business Analysis
-- 📈 Interactive Power BI Dashboard
-- 💰 Sales & Profit Analysis
-- 📍 Regional Performance Analysis
-- 💳 Payment Mode Analysis
-- 📦 Product Performance Analysis
+---
 
 ## 🔄 Project Workflow
 
-```text
+```
 Raw Ecommerce Data
         │
         ▼
-Data Cleaning
+Data Cleaning & Preprocessing (Python)
         │
         ▼
-Exploratory Data Analysis
+Exploratory Data Analysis (Python)
         │
         ▼
-SQL Business Analysis
+SQL Business Analysis (MySQL)
         │
         ▼
 Power BI Dashboard
         │
         ▼
-Business Insights
+Business Insights & Reporting
 ```
+
+---
 
 ## 🐍 Python Analysis
 
-Python was used for complete data preprocessing and exploratory analysis.
+Python was used for data preprocessing and exploratory analysis.
 
 ### Tasks Performed
 
-- 🧹 Cleaned missing and inconsistent data
-- 📊 Performed Exploratory Data Analysis (EDA)
-- 📈 Analyzed sales and profit trends
-- 📦 Category & Sub-category analysis
-- 🌍 Regional performance analysis
-- 💳 Payment mode analysis
-- 📅 Monthly sales trend analysis
+- 🧹 Cleaned missing, duplicate, and inconsistent data
+- 📊 Exploratory Data Analysis (EDA)
+- 📈 Sales and profit trend analysis
+- 📦 Category & sub-category breakdown
+- 🌍 Regional performance comparison
+- 💳 Payment mode distribution
+- 📅 Monthly and daily sales trends
 
-Python helped prepare high-quality data before SQL analysis and Power BI visualization.
-
+---
 
 ## 🗄️ SQL Analysis
 
-SQL was used to answer important business questions from the cleaned ecommerce dataset.
+SQL was used to answer key business questions from the cleaned dataset.
 
-### SQL Queries Performed
+### Queries Performed
 
-- 💰 Top 5 customers by spending
-- 🛒 Best-selling product categories
-- 🌍 Regional sales analysis
-- 📈 Monthly revenue trends
-- 💳 Payment mode distribution
-- 📦 Product quantity analysis
-- 📅 Daily sales trends
-- 💹 Profit margin by region
+| # | Query |
+|---|---|
+| 1 | 💰 Top 5 customers by total spending |
+| 2 | 🛒 Best-selling product categories |
+| 3 | 🌍 Regional sales breakdown |
+| 4 | 📈 Monthly revenue trends |
+| 5 | 💳 Payment mode distribution |
+| 6 | 📦 Product quantity analysis |
+| 7 | 📅 Daily sales patterns |
+| 8 | 💹 Profit margin by region |
 
-These SQL analyses provided valuable business insights before building the Power BI dashboard.
-
+---
 
 ## 📊 Power BI Dashboard
 
-The cleaned data was visualized in Power BI to create an interactive business dashboard.
+The cleaned data was visualized in Power BI for interactive business reporting.
 
-### Dashboard Includes
+### Dashboard Features
 
-- 📦 Total Orders KPI
-- 💰 Total Sales KPI
+- 📦 Total Orders KPI Card
+- 💰 Total Sales KPI Card
 - 📈 Average Order Value
-- 📊 Monthly Sales & Profit Trend
-- 🛍️ Sales by Category
-- 🌍 Profit by Region
-- 💳 Payment Mode Distribution
-
-The dashboard helps stakeholders quickly monitor business performance and identify opportunities.
+- 📊 Monthly Sales & Profit Trend (Line Chart)
+- 🛍️ Sales by Category (Bar Chart)
+- 🌍 Profit by Region (Map / Bar)
+- 💳 Payment Mode Distribution (Pie Chart)
 
 ---
 
 ## 💡 Key Business Insights
 
-- 🏆 Identified top-performing product categories
-- 📈 Sales remained consistent across most months
-- 🌍 Regional performance differences were identified
-- 💳 Customer payment methods were almost equally distributed
-- 📦 Category analysis highlighted business opportunities
-- 📊 Dashboard enables faster business decision-making
+- 🏆 Top product categories drive the majority of revenue
+- 📈 Sales remained consistent across most months with seasonal peaks
+- 🌍 Significant regional performance differences were identified
+- 💳 Payment methods are almost equally distributed across customers
+- 📦 Certain categories present untapped growth opportunities
+- 📊 Interactive dashboard enables faster, data-driven decisions
 
+---
 
 ## 📂 Project Structure
 
-```text
+```
 Ecommerce_Sales_Analysis/
 │
-├── Ecommerce_Sales.ipynb
-├── ecommerce_queries.sql
-├── Ecommerce_Sales_Data_2024_2025.xlsx
-├── README.md
+├── Ecommerce_Sales.ipynb                   # Python EDA & analysis
+├── Ecommerce_Sales_Analysis.pbix           # Power BI dashboard
+├── Ecommerce_Sales_Analysis_sql_queries.sql # SQL business queries
+├── Ecommerce_Sales_Data_2024_2025.xlsx     # Raw dataset
+├── cover.png                               # Project cover image
+└── README.md                               # Project documentation
 ```
 
+---
 
 ## 🚀 Future Improvements
 
-- 🌐 Deploy dashboard online
-- 📱 Create interactive web application
-- 📈 Predict future sales using Machine Learning
+- 🌐 Deploy Power BI dashboard online (Power BI Service)
+- 📱 Build an interactive web app with Streamlit
+- 📈 Predict future sales using Machine Learning (ARIMA, Prophet)
 - 🤖 Add AI-powered business recommendations
-- ☁️ Connect live ecommerce database
+- ☁️ Connect to a live ecommerce database for real-time analytics
 
-
-## 👨‍💻 Author
-
-**Ravi Suthar**
-
-**Passionate Data Science learner building practical Machine Learning, SQL, and Analytics projects.**
-
-🌐 Portfolio:
-https://ravisuthar-13.github.io/ravi-portfolio/
-
-💼 LinkedIn:
-https://www.linkedin.com/in/ravi-suthar/
-
-🐙 GitHub:
-https://github.com/ravisuthar-13
-
+---
 
 ## 📜 License
 
-This project is licensed under the MIT License.
-
-You are free to use, modify, and distribute this project for learning purposes.
-
+This project is licensed under the **MIT License** — free to use, modify, and distribute for learning purposes.
 
 ---
 
 <p align="center">
-⭐ If you found this project helpful, consider giving it a Star on GitHub!
-</p>
-
-<p align="center">
-Made with ❤️ by <b>Ravi Suthar</b>
+⭐ If you found this project helpful, consider giving it a star on GitHub!
 </p>
