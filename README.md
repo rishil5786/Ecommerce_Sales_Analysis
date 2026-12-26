@@ -12,12 +12,28 @@
 
 | Feature | Details |
 |---|---|
-| 📦 Dataset | 5,000 Ecommerce Transactions (2024–2025) |
-| 🛠️ Tools | Python, MySQL, Power BI |
-| 📊 Dashboard | Interactive Power BI Dashboard |
-| 🧹 Data Cleaning | ✅ Completed |
-| 📈 EDA | Exploratory Data Analysis |
-| 🗄️ SQL Queries | 10+ Business Queries |
+| 📦 Dataset | 5,000 Ecommerce Transactions (`2023-10-04` to `2025-10-03`, 0 missing values) |
+| 🛠️ Tools | Python (Pandas), MySQL, Power BI |
+| 📊 Dashboard | Interactive Power BI Dashboard (`Ecommerce_Sales_Analysis.pbix`) |
+| 🧹 Data Cleaning | ✅ Completed (standardized 14 columns across 5,000 orders) |
+| 📈 EDA | Exploratory Data Analysis (`Ecommerce_Sales.ipynb`) |
+| 🗄️ SQL Queries | 10 Business Queries (`Ecommerce_Sales_Analysis_sql_queries.sql`) |
+
+---
+
+## 🏆 Key Results & Business Metrics (Resume Highlights)
+
+- **Overall Performance (5,000 Orders | 4,844 Unique Customers | 14,963 Units Sold)**:
+  - **Total Sales**: `533,666,024.35` | **Total Profit**: `79,708,734.91` | **Average Order Value**: `106,733.20`
+- **Regional Breakdown**:
+  - **North** led with `143,578,200` Sales (`21,343,004.33` Profit), followed by **East** (`135,811,600` Sales / `20,532,558.12` Profit), **West** (`131,046,000` Sales / `19,580,123.14` Profit), and **South** (`123,230,200` Sales / `18,253,049.32` Profit).
+- **Top Categories by Profit** (across 10 categories & 50 sub-categories):
+  - **Furniture** (`8,693,087.03`), **Home Decor** (`8,556,846.94`), **Clothing** (`8,445,750.29`), **Books** (`8,076,273.29`), and **Electronics** (`8,042,133.88`). *(By total Sales, Home Decor ranked #1 at `57,233,222.35`, followed by Furniture at `56,647,187.90`.)*
+- **Top 5 Cities by Sales** (across 20 cities):
+  - **Bangalore** (`29,989,840.85`), **Lucknow** (`29,901,483.40`), **Guwahati** (`29,606,888.90`), **Chandigarh** (`29,331,057.35`), and **Jaipur** (`29,319,402.90`).
+- **Discount & Payment Insights**:
+  - Discount vs. Profit showed a weak negative Pearson correlation (`-0.0885`).
+  - Payment modes were evenly distributed across all 5,000 orders: **Net Banking** (`1,010`), **COD** (`1,005`), **Debit Card** (`1,003`), **Credit Card** (`994`), and **UPI** (`988`).
 
 ---
 
@@ -41,7 +57,7 @@ This project transforms raw transaction data into **meaningful business insights
 | 🌍 Regions | North, South, East, West |
 | 🛍️ Categories | Multiple Product Categories |
 | 💳 Payment Modes | COD, Credit Card, Debit Card, Net Banking, UPI |
-| 📅 Period | 2024 – 2025 |
+| 📅 Period | `2023-10-04` to `2025-10-03` |
 
 ---
 
@@ -51,7 +67,7 @@ This project transforms raw transaction data into **meaningful business insights
 |---|---|
 | **Language** | Python, SQL |
 | **Database** | MySQL |
-| **Python Libraries** | Pandas, NumPy, Matplotlib, Seaborn |
+| **Python Libraries** | Pandas |
 | **Visualization** | Power BI |
 | **Environment** | Jupyter Notebook |
 | **Version Control** | Git & GitHub |
